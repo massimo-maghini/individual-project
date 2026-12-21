@@ -1,7 +1,7 @@
-# MASSIMO'S PROJECT
+# Milano Dispensers
 A chat assistant that answers questions from my own library of documents.
 ## Who it's for
-[One or two sentences. Example: hikers planning a day trip on the local trails.]
+Ugolini dispenser users who want to learn more about the company, explore the machines it offers, and access individual product manuals.
 ## What it will answer
 - [A question a real person would ask]
 - [Another question]
